@@ -1,0 +1,294 @@
+:root{--brown:#8e3212;--brown2:#a9431b;--orange:#f36c21;--cream:#fffaf6;--ink:#2c241f;--muted:#777;--line:#e7e1dd;--bg:#f5f6f8;--green:#138a52;--red:#c93535}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}a{text-decoration:none;color:inherit}.container{width:min(1180px,92%);margin:auto}.topbar{background:#5d210e;color:#fff;font-size:12px}.topbar-inner{display:flex;justify-content:space-between;padding:7px 0}.site-header{background:#fff;box-shadow:0 2px 10px #00000010;position:sticky;top:0;z-index:20}.navbar{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;color:var(--brown)}.brand small{display:block;color:#777;font-size:10px;font-weight:400}.brand-mark{width:42px;height:42px;background:var(--brown);color:#fff;border-radius:9px;display:grid;place-items:center;font-weight:800}.nav-links{display:flex;align-items:center;gap:4px}.nav-links a{padding:9px 11px;border-radius:6px;font-size:14px}.nav-links a:hover,.nav-links .active{background:#fff0e9;color:var(--brown);font-weight:700}.nav-links .cart-link span{background:var(--orange);color:#fff;border-radius:20px;padding:2px 6px;font-size:11px}.menu-toggle{display:none;border:0;background:transparent;font-size:24px}.hero{background:linear-gradient(120deg,#7e2c10,#ad481c);color:#fff;padding:75px 0}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:50px}.hero h1{font-size:46px;line-height:1.1;margin:0 0 15px}.hero p{font-size:18px;max-width:620px;color:#ffe9dd}.hero-card{background:#ffffff16;border:1px solid #ffffff30;border-radius:18px;padding:30px;text-align:center}.plate{font-size:95px;display:block}.btn{display:inline-block;border:0;background:var(--orange);color:#fff;padding:11px 18px;border-radius:7px;font-weight:700;cursor:pointer}.btn:hover{filter:brightness(.95)}.btn-outline{background:#fff;border:1px solid var(--brown);color:var(--brown)}.btn-sm{padding:8px 13px}.section{padding:48px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:22px}.section h2{margin:0;font-size:28px}.muted{color:var(--muted)}.grid{display:grid;gap:18px}.grid-4{grid-template-columns:repeat(4,1fr)}.grid-3{grid-template-columns:repeat(3,1fr)}.grid-2{grid-template-columns:repeat(2,1fr)}.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px;box-shadow:0 3px 15px #00000008}.menu-card{overflow:hidden;padding:0}.menu-img{height:190px;width:100%;padding:12px;background:#f8f5f2;display:flex;align-items:center;justify-content:center;font-size:75px;box-sizing:border-box}.menu-body{padding:17px}.price{color:var(--brown);font-weight:800}.badge{display:inline-block;background:#fff0e7;color:var(--brown);border-radius:30px;padding:4px 9px;font-size:11px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.stat{background:#fff;border-radius:10px;border:1px solid var(--line);padding:18px}.stat b{display:block;font-size:25px;color:var(--brown)}.form{display:grid;gap:13px}.form label{font-weight:700;font-size:13px}.form input,.form select,.form textarea{width:100%;padding:11px 12px;border:1px solid #d9d3cf;border-radius:6px;background:#fff;font:inherit}.form textarea{min-height:110px}.page-title{padding:35px 0;background:#f0f1f3;border-bottom:1px solid var(--line)}.page-title h1{margin:0;color:var(--brown)}.table-wrap{overflow:auto}.table{width:100%;border-collapse:collapse;background:#fff}.table th,.table td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;font-size:13px}.table th{background:#7d2d12;color:#fff}.table tr:hover td{background:#fffaf7}.footer{margin-top:40px;background:#38170c;color:#f9e9df}.footer-grid{padding:38px 0;display:grid;grid-template-columns:2fr 1fr 1fr;gap:35px}.footer h3,.footer h4{margin-top:0}.footer a{display:block;margin:7px 0;color:#f6d9ca}.copyright{text-align:center;border-top:1px solid #ffffff18;padding:14px;font-size:12px;color:#d7bdb0}.alert{padding:12px 15px;border-radius:7px;margin:15px 0;background:#e8f7ee;color:#12683e}.alert.error{background:#ffe9e9;color:#9d2525}.pill-green{color:#087644;background:#e4f7ed;padding:4px 8px;border-radius:20px;font-size:11px}.pill-orange{color:#9a4d00;background:#fff0d9;padding:4px 8px;border-radius:20px;font-size:11px}.pill-red{color:#a52323;background:#ffe5e5;padding:4px 8px;border-radius:20px;font-size:11px}.checkout-grid{display:grid;grid-template-columns:1.5fr .8fr;gap:20px}.summary-row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line)}.summary-row.total{font-size:18px;font-weight:800;color:var(--brown)}.center{text-align:center}.empty{padding:45px;text-align:center;color:#777}.faq details{background:#fff;border:1px solid var(--line);padding:15px 18px;border-radius:7px;margin-bottom:10px}.faq summary{font-weight:700;cursor:pointer}.notice{background:#fff7e9;border-left:4px solid var(--orange);padding:13px}.category-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}.category-tabs a{background:#fff;border:1px solid var(--line);padding:8px 13px;border-radius:30px}.category-tabs a.active{background:var(--brown);color:#fff}.searchbar{display:flex;gap:8px;margin-bottom:20px}.searchbar input{flex:1}.login-box{width:min(430px,92%);margin:55px auto}.auth-logo{text-align:center;margin-bottom:20px}.admin-layout{display:grid;grid-template-columns:220px 1fr;min-height:100vh;background:#f4f5f7}.sidebar{background:#6f260f;color:#fff;padding:18px 13px}.side-brand{padding:10px 8px 22px;border-bottom:1px solid #ffffff25;margin-bottom:14px}.side-brand small{display:block;color:#f4c7b2}.side-link{display:block;padding:10px 12px;border-radius:5px;margin:4px 0;font-size:13px}.side-link:hover,.side-link.active{background:#f36c21}.admin-main{min-width:0}.admin-top{height:65px;background:#fff;border-bottom:1px solid #ddd;display:flex;align-items:center;justify-content:space-between;padding:0 25px}.admin-content{padding:25px}.admin-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.admin-title h1{font-size:25px;margin:0;color:#713015}.kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.kpi{background:#fff;border-radius:8px;border:1px solid #ddd;padding:17px}.kpi small{color:#777}.kpi strong{display:block;font-size:22px;color:#7d2d12;margin-top:5px}.action-row{display:flex;gap:8px;flex-wrap:wrap}.btn-danger{background:#d83c3c}.btn-dark{background:#4a4a4a}.btn-green{background:#15915a}.filter{background:#fff;border:1px solid #ddd;padding:15px;border-radius:8px;margin-bottom:15px}.chartbar{height:13px;background:#eee;border-radius:20px;overflow:hidden}.chartbar span{display:block;height:100%;background:#a9431b}.cashier-menu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;width:100%;align-items:stretch}.cashier-menu-card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 3px 12px #00000008;display:flex;flex-direction:column}.cashier-menu-card>img,.cashier-menu-placeholder{width:100%;height:150px;object-fit:cover;background:#fff0e7}.cashier-menu-placeholder{display:grid;place-items:center;font-size:52px}.cashier-menu-body{padding:14px;display:flex;flex-direction:column;gap:8px}.cashier-menu-body h3{font-size:16px;margin:0;min-height:42px}.cashier-menu-body strong{color:var(--brown)}.cashier-add-form{display:flex;gap:7px;align-items:center}.cashier-add-form input{width:68px;padding:8px;border:1px solid #d9d3cf;border-radius:6px}.cashier-add-form .btn{flex:1}
+.mobile-hide{display:block}
+@media(max-width:900px){.nav-links{display:none}.nav-open .nav-links{display:flex;position:absolute;left:0;right:0;top:102px;background:#fff;flex-direction:column;align-items:stretch;padding:15px;box-shadow:0 10px 20px #0002}.menu-toggle{display:block}.hero-grid,.checkout-grid,.grid-2{grid-template-columns:1fr}.grid-4,.grid-3,.stats,.kpi-grid{grid-template-columns:repeat(2,1fr)}.admin-layout{grid-template-columns:1fr}.sidebar{display:none}.admin-content{padding:15px}.footer-grid{grid-template-columns:1fr}.hero h1{font-size:36px}}
+@media(max-width:560px){.grid-4,.grid-3,.stats,.kpi-grid{grid-template-columns:1fr}.topbar-inner{font-size:10px}.hero{padding:50px 0}.hero h1{font-size:31px}.mobile-hide{display:none}}
+
+@media(max-width:1100px){.cashier-menu-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cashier-menu-grid{grid-template-columns:1fr}.cashier-menu-card>img,.cashier-menu-placeholder{height:170px}}
+@media print { body * { visibility:hidden !important; } .receipt, .receipt * { visibility:visible !important; } .receipt { position:absolute; left:0; top:0; width:100%; max-width:520px !important; box-shadow:none !important; } }
+
+/* Kasir: menu tersusun sebagai grid yang turun ke bawah, bukan melebar sebagai tabel. */
+.cashier-menu-card{min-width:0;max-width:100%;}
+@media(max-width:1250px){.admin-content{padding:20px}.cashier-menu-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:760px){.cashier-menu-grid{grid-template-columns:1fr}.cashier-menu-card>img,.cashier-menu-placeholder{height:190px;}}
+
+/* Perbaikan tombol Tambah pada menu Kasir */
+.cashier-add-form{width:100%;min-width:0;}
+.cashier-add-form input{flex:0 0 68px;min-width:68px;}
+.cashier-add-form .btn{flex:1 1 auto;min-width:88px;white-space:nowrap;text-align:center;overflow:visible;line-height:1.2;padding-left:12px;padding-right:12px;}
+@media(max-width:400px){.cashier-add-form .btn{min-width:82px;padding-left:9px;padding-right:9px;font-size:13px;}}
+
+/* POS offline */
+.cashier-pos-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(320px,.85fr);gap:18px;align-items:start}.cashier-pos-panel{min-width:0}.cashier-menu-card{min-width:0}.cashier-pay-btn{width:100%;font-size:15px}.summary-row.total strong{color:var(--brown)}
+@media(max-width:900px){.cashier-pos-grid{grid-template-columns:1fr}}
+
+/* Logo */
+.brand-logo{display:block;width:52px;height:52px;border-radius:50%;object-fit:cover;flex:none}.brand-logo-auth{width:72px;height:72px;margin:0 auto 6px}.side-brand .brand-logo-side{width:44px;height:44px;margin-bottom:8px}
+
+/* Logo di setiap bagian */
+.footer-logo{width:56px;height:56px;margin-bottom:10px;background:#fff}
+.hero-logo{width:88px;height:88px;margin:0 auto 10px;background:#fff}
+.brand-logo-top{width:34px;height:34px}.admin-top-title{display:flex;align-items:center;gap:10px}
+.page-title .container{position:relative;padding-right:64px}
+.page-title .container::after{content:"";position:absolute;right:0;top:50%;width:48px;height:48px;transform:translateY(-50%);background:url(../img/logo.png) center/contain no-repeat}
+.auth-logo h2{margin:6px 0 4px}
+
+/* Menu pesanan online: kartu rapi, foto tampil penuh tanpa terpotong/zoom, dan tulisan seragam */
+.menu-grid{align-items:stretch}
+.menu-card{display:flex;flex-direction:column;height:100%}
+.menu-card .menu-img{
+  flex:none;
+  width:100% !important;
+  height:190px !important;
+  padding:12px !important;
+  background:#f8f5f2 !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  overflow:hidden !important;
+  box-sizing:border-box !important;
+}
+.menu-card .menu-img>img{
+  position:static !important;
+  width:auto !important;
+  height:auto !important;
+  min-width:0 !important;
+  min-height:0 !important;
+  max-width:100% !important;
+  max-height:100% !important;
+  object-fit:contain !important;
+  object-position:center center !important;
+  border-radius:6px !important;
+  transform:none !important;
+}
+.menu-card .menu-body{display:flex;flex-direction:column;flex:1;align-items:flex-start;gap:0}
+.menu-card .menu-name{font-size:17px;line-height:1.3;margin:10px 0 4px;color:var(--ink);min-height:2.6em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.menu-card .menu-desc{font-size:13px;line-height:1.5;color:var(--muted);margin:0 0 14px;min-height:3em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.menu-card .menu-foot{margin-top:auto;width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px;border-top:1px solid var(--line)}
+.menu-card .menu-foot .price{font-size:16px;white-space:nowrap}
+.menu-card .menu-foot .btn{white-space:nowrap;text-align:center}
+
+/* Harga promo: harga awal kecil abu-abu di atas, harga promo di bawah */
+.menu-card .price-wrap{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  line-height:1.2;
+  gap:2px;
+}
+.menu-card .price-old{
+  font-size:12px;
+  font-weight:500;
+  color:#8a8a8a;
+  text-decoration:none;
+  white-space:nowrap;
+}
+.menu-card .price-promo{
+  font-size:16px;
+  font-weight:800;
+  color:var(--brown);
+  white-space:nowrap;
+}
+
+.category-tabs a{white-space:nowrap;font-size:14px}
+.searchbar input{padding:11px 14px;border:1px solid #d9d3cf;border-radius:6px;font:inherit}
+@media(max-width:560px){.page-title .container{padding-right:52px}.page-title .container::after{width:38px;height:38px}.page-title h1{font-size:24px}.menu-card .menu-name{min-height:0}.menu-card .menu-desc{min-height:0}}
+
+/* Tracking pesanan */
+.tracking-timeline{position:relative;margin:10px 0 0;padding-left:30px}
+.tracking-timeline:before{content:'';position:absolute;left:9px;top:7px;bottom:7px;width:2px;background:#ddd}
+.tracking-step{position:relative;display:flex;gap:12px;min-height:52px;padding-bottom:12px;color:#777}
+.tracking-step .tracking-dot{position:absolute;left:-27px;top:3px;width:16px;height:16px;border-radius:50%;background:#ddd;border:3px solid #fff;box-shadow:0 0 0 1px #ddd}
+.tracking-step.done{color:#4b3525}.tracking-step.done .tracking-dot{background:var(--brown);box-shadow:0 0 0 1px var(--brown)}
+.tracking-time{font-size:12px;color:#8a7a70;margin-top:2px}
+.confirm-box{margin-top:18px;padding:16px 18px;border:1px solid #f3c9a8;background:#fff6ec;border-radius:10px}
+.confirm-box h3{margin:0 0 6px}.confirm-box p{margin:0 0 10px}
+.confirm-box.done{background:#e8f7ee;border-color:#b9e4cb;color:#12683e}
+a.kpi{display:block;color:inherit}a.kpi:hover{box-shadow:0 4px 14px rgba(0,0,0,.08)}
+
+/* Carousel menu favorit pada beranda: horizontal, responsif, dan dapat digeser. */
+.menu-carousel{display:flex;gap:18px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding:4px 2px 16px;scrollbar-width:thin}
+.menu-carousel>.menu-card{flex:0 0 clamp(230px,27%,300px);min-width:0;scroll-snap-align:start}
+.menu-carousel:focus-visible{outline:2px solid #c49b63;outline-offset:3px}
+@media(max-width:600px){.menu-carousel{gap:12px}.menu-carousel>.menu-card{flex-basis:78%;max-width:290px}}
+/* ===== Notifikasi admin: lencana, chip bilah atas, banner, tombol suara ===== */
+.nbadge{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:12px;font-size:11px;font-weight:800;line-height:1.5;vertical-align:middle;color:#fff}
+.nbadge[hidden],.nbtop[hidden]{display:none!important}
+.nb-red{background:#e03131}.nb-amber{background:#e8890c}
+.admin-top-right{display:flex;align-items:center;gap:12px;min-width:0}
+.nbtop-wrap{display:flex;align-items:center;gap:6px}
+.nbtop{display:inline-flex;align-items:center;gap:2px;padding:4px 10px;border-radius:14px;font-size:12px;font-weight:700;color:#fff;white-space:nowrap}
+.nbtop-red{background:#e03131}.nbtop-amber{background:#e8890c}
+.nbsound{border:1px solid #ddd;background:#fff;border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:15px;line-height:1;padding:0}
+.nbsound:hover{background:#fff4ec}
+#nbToast{position:fixed;top:74px;right:16px;z-index:9999;display:flex;flex-direction:column;gap:8px;max-width:min(360px,calc(100vw - 32px))}
+.nbtoast-item{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #f0c9a8;border-left:5px solid var(--orange);border-radius:8px;padding:11px 13px;box-shadow:0 6px 22px rgba(0,0,0,.18);font-size:14px}
+.nbtoast-ico{font-size:20px}.nbtoast-txt{flex:1;font-weight:700;color:#5d210e}
+.nbtoast-link{background:var(--orange);color:#fff;padding:5px 11px;border-radius:6px;font-size:13px;font-weight:700}
+.nbtoast-x{border:0;background:none;font-size:20px;line-height:1;cursor:pointer;color:#777;padding:0 2px}
+.nbtoast-hint{border-left-color:#e8890c;font-size:13px;color:#5d210e}
+@media(max-width:560px){.nbtop .nb-lbl{display:none}.nbtop{padding:4px 8px}.admin-top-right{gap:6px}}
+
+/* ===== Pesan Masuk (admin) & penanda baru ===== */
+.pill-new{display:inline-block;background:#e03131;color:#fff;padding:2px 7px;border-radius:10px;font-size:10px;font-weight:800;margin-left:4px;vertical-align:middle}
+tr.row-new td{background:#fff6f0}
+.pm-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:12px 0}
+.pm-meta div{background:#faf6f2;border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.pm-meta small{display:block;color:#777;font-size:11px;text-transform:uppercase;letter-spacing:.03em}
+.pm-meta strong{display:block;margin-top:2px;word-break:break-word}
+.pm-body{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px;white-space:normal;word-break:break-word}
+.pm-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.pm-filter{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:15px}
+.pm-filter input,.pm-filter select{padding:9px 11px;border:1px solid #d9d3cf;border-radius:6px;font:inherit;background:#fff}
+.pm-qty{width:80px;padding:7px;border:1px solid #d9d3cf;border-radius:6px}
+.pm-menu-list{max-height:340px;overflow:auto;border:1px solid var(--line);border-radius:8px}
+
+/* ===== Popup pesanan online baru (layar penuh) ===== */
+body.nbalert-open{overflow:hidden}
+.nbalert{position:fixed;inset:0;z-index:10000;background:rgba(20,8,2,.78);display:flex;align-items:center;justify-content:center;padding:16px}
+.nbalert[hidden]{display:none}
+.nbalert-card{width:100%;max-width:400px;background:#fff;border-radius:18px;padding:26px 22px 22px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.45);animation:nbalert-pop .35s ease-out}
+.nbalert-bell{width:92px;height:92px;margin:-70px auto 10px;border-radius:50%;background:#e03131;color:#fff;font-size:46px;line-height:92px;box-shadow:0 0 0 0 rgba(224,49,49,.6);animation:nbalert-pulse 1.2s infinite,nbalert-shake .9s infinite}
+.nbalert-card h2{margin:0 0 4px;font-size:24px;color:#5d210e}
+.nbalert-count{margin:0 0 14px;color:#777;font-weight:600}
+.nbalert-info{background:#faf6f2;border:1px solid #f0c9a8;border-radius:10px;padding:8px 12px;margin-bottom:16px;text-align:left}
+.nbalert-info:empty{display:none}
+.nbalert-row{display:flex;justify-content:space-between;gap:10px;padding:5px 0;font-size:14px}
+.nbalert-row span{color:#777}.nbalert-row b{text-align:right;word-break:break-word}
+.nbalert-btn{display:block;background:#16a34a;color:#fff;font-size:18px;font-weight:800;padding:15px;border-radius:12px;text-decoration:none}
+.nbalert-btn:hover{background:#15803d}
+.nbalert-hint{margin:12px 0 0;font-size:13px;color:#b45309;font-weight:700}
+.nbalert-hint[hidden]{display:none}
+@keyframes nbalert-pop{from{transform:scale(.8);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes nbalert-pulse{70%{box-shadow:0 0 0 22px rgba(224,49,49,0)}100%{box-shadow:0 0 0 0 rgba(224,49,49,0)}}
+@keyframes nbalert-shake{0%,100%{transform:rotate(0)}15%{transform:rotate(-14deg)}30%{transform:rotate(12deg)}45%{transform:rotate(-9deg)}60%{transform:rotate(6deg)}75%{transform:rotate(0)}}
+
+
+/* ===== Versi mobile (v9) ===== */
+.admin-menu-btn,.sidebar-backdrop{display:none}
+.kpi-grid-3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){
+  .kpi-grid-3{grid-template-columns:repeat(2,1fr)}
+  .admin-menu-btn{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;flex:0 0 36px;border:1px solid #ddd;border-radius:10px;background:#fff;font-size:20px;line-height:1;color:var(--brown);cursor:pointer;padding:0}
+  .sidebar{display:block;position:fixed;top:0;left:0;bottom:0;width:248px;max-width:80vw;overflow-y:auto;overscroll-behavior:contain;z-index:70;transform:translateX(-102%);transition:transform .25s ease;box-shadow:none;-webkit-overflow-scrolling:touch}
+  .sidebar-open .sidebar{transform:none;box-shadow:6px 0 28px rgba(0,0,0,.35)}
+  .sidebar-backdrop{display:block;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:65;opacity:0;pointer-events:none;transition:opacity .25s ease}
+  .sidebar-open .sidebar-backdrop{opacity:1;pointer-events:auto}
+  body.sidebar-open{overflow:hidden}
+  .admin-top{padding:0 12px;gap:8px;position:sticky;top:0;z-index:30}
+  .admin-top-title{min-width:0;gap:8px}
+  .admin-top-title b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px}
+}
+@media(max-width:560px){
+  .kpi-grid-3{grid-template-columns:repeat(2,1fr)}
+  .admin-title{flex-wrap:wrap;gap:10px}
+}
+
+
+/* ===== Mobile ringkas (v11): tombol, menu, dan teks lebih kecil ===== */
+@media(max-width:900px){
+  .menu-toggle{font-size:22px;padding:2px 6px}
+  .nav-links a{padding:9px 12px;font-size:14px;border-radius:7px}
+  .side-link{padding:9px 12px;font-size:13px;margin:2px 0}
+  .sidebar{padding:14px 10px}
+}
+@media(max-width:560px){
+  body{font-size:14px}
+  .btn,.nhm-btn-ghost,button.btn{padding:8px 14px;font-size:13px;line-height:1.25;border-radius:7px}
+  input,select,textarea{font-size:16px;padding:8px 11px}
+  .section h2{font-size:21px}
+  h2{font-size:19px}
+  .page-title h1,.admin-title h1{font-size:20px}
+  .card{padding:14px}
+  .card h3,.menu-card h3{font-size:15px}
+  .kpi{padding:12px 14px}
+  .kpi strong{font-size:19px}
+  .admin-content{padding:12px}
+  .hero h1{font-size:24px}
+  .nav-links a{padding:8px 12px;font-size:13.5px}
+}
+
+@media(max-width:560px){
+  .kpi-grid,.kpi-grid-3{grid-template-columns:repeat(2,1fr);gap:10px}
+  .kpi{font-size:12px;padding:10px 12px}
+  .kpi strong{font-size:17px}
+  .nhm-hero-btns .btn,.nhm-hero-btns .nhm-btn-ghost{display:inline-flex;align-items:center;justify-content:center;text-align:center}
+}
+
+
+/* ===== Kartu menu 2 kolom ringkas ala aplikasi belanja (v12) ===== */
+@media(max-width:760px){
+  .cashier-pos-panel .card{padding:10px}
+  .cashier-pos-panel h2{font-size:17px;margin:0 0 8px}
+  .cashier-menu-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+  .cashier-menu-card{border-radius:8px}
+  .cashier-menu-card>img,.cashier-menu-placeholder{height:96px!important;font-size:34px}
+  .cashier-menu-body{padding:8px!important;gap:5px!important}
+  .cashier-menu-body h3{font-size:12.5px!important;min-height:0!important;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .cashier-menu-body strong{font-size:13px}
+  .cashier-add-form{gap:5px!important}
+  .cashier-add-form input{flex:0 0 38px!important;min-width:38px!important;width:38px!important;padding:5px 2px!important;font-size:14px!important;text-align:center}
+  .cashier-add-form .btn{min-width:0!important;padding:6px!important;font-size:12px!important}
+}
+@media(max-width:560px){
+  body .menu-grid,body .menu-grid.grid-4{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+  body .menu-card .menu-img{height:118px!important;min-height:118px!important;max-height:118px!important;padding:6px!important}
+  body .menu-card .menu-body{padding:8px 10px 10px!important}
+  body .menu-card .badge{font-size:10px;padding:2px 7px}
+  body .menu-card .menu-name{font-size:13px;margin:6px 0 2px;line-height:1.3}
+  body .menu-card .menu-body small{font-size:11px}
+  body .menu-card .menu-desc{display:none}
+  body .menu-card .menu-foot{flex-direction:column;align-items:stretch;gap:6px;padding-top:6px;border-top:0}
+  body .menu-card .menu-foot .price,body .menu-card .price-promo{font-size:14px}
+  body .menu-card .price-old{font-size:11px}
+  body .menu-card .menu-foot .btn{width:100%;padding:6px 8px;font-size:12px}
+  body .menu-carousel{gap:10px}
+  body .menu-carousel>.menu-card{flex:0 0 46%;max-width:none}
+}
+
+
+/* ===== Kompak untuk SEMUA halaman di HP (v12) ===== */
+@media(max-width:560px){
+  body{font-size:13px}
+  .container{padding-left:12px;padding-right:12px}
+  .section{padding:20px 0}
+  .section-head{margin-bottom:10px;gap:8px}
+  .section-head p,.muted{font-size:12px}
+  h1{font-size:19px}
+  h2,.section h2{font-size:17px}
+  h3{font-size:14px}
+  .page-title{padding:12px 0}
+  .page-title h1,.admin-title h1{font-size:18px}
+  .card{padding:12px;border-radius:9px}
+  .badge{font-size:10.5px;padding:2px 8px}
+  .table th,.table td{padding:7px 8px;font-size:12px}
+  label{font-size:12px}
+  input,select,textarea{font-size:14px;padding:7px 10px;border-radius:6px}
+  .btn{padding:7px 12px;font-size:12.5px}
+  .btn-sm{padding:5px 10px;font-size:12px}
+  .side-section-title{padding:8px 10px;font-size:11.5px}
+  .topbar-inner{padding-top:5px;padding-bottom:5px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .stats .card strong,.stat strong{font-size:20px}
+  .md-wrap{grid-template-columns:1fr;gap:12px}
+  .md-info h2{font-size:19px;margin:6px 0 4px}
+  .md-img{min-height:0;padding:8px;font-size:60px}
+  .md-img img{max-height:230px}
+  .md-desc{font-size:13px;margin:0 0 12px}
+  footer,.footer{font-size:12.5px}
+  .footer-grid{gap:16px}
+  .footer h3,.footer h4{font-size:14px}
+}
+
+@media(max-width:560px){
+  .searchbar{gap:6px}
+  .searchbar .btn,.searchbar button{padding:7px 12px;font-size:12.5px;height:auto}
+  .searchbar input,.searchbar select{height:auto}
+  .side-section-title{font-size:11px}
+}
+
+@media(max-width:560px){
+  .searchbar .btn{padding:6px 12px!important;line-height:1.2!important;min-height:0!important}
+  .nhm-hero-btns .btn,.nhm-hero-btns .nhm-btn-ghost{padding:7px 12px!important;font-size:12.5px!important;line-height:1.2}
+}
